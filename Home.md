@@ -1,6 +1,8 @@
 ### OLA Trigger configuration to control Rigport SmartVT products with sockets/relays using DMX
 How-to by [Johan Nilsson](https://gobo.ws)      
-<br>
+
+***
+
 ### Install OLA
 
 First you need to install the software [OLA](https://www.openlighting.org/ola/) (Open Lighting Architecture)  
@@ -32,11 +34,11 @@ Control the olad process with:
 <br>
 Now you should start OLA (olad)  
 <br>
-<br>
 **Please note:** If there is a local firewall enabled on the device where you installed OLA, then inbound  
 UDP packets must be allowed for Art-Net or sACN. Additionally, accept incoming TCP traffic on port  
 9090 if you want to access OLA's web interface from another machine on your LAN.  
-<br>
+***
+
 ### Add a universe in OLA  
 
 Open a web browser and visit [http://localhost:9090](http://localhost:9090). If you are accessing OLA from a different machine,  
@@ -44,7 +46,7 @@ replace 'localhost' with the hostname or IP address of the machine running OLA.
 Look for the 'Add Universe' button and click on it.  
 <br>
 ![Screenshot 1](https://raw.githubusercontent.com/gobo-ws/rigport-smartvt/main/screenshot1.png)
-<br>
+<br>  
 A new dialog box will appear, prompting you to enter the necessary details for the new universe. This  
 includes specifying the Universe ID, Universe Name, and Available Ports.  
 - Universe ID: This corresponds to the incoming universe from the light console. It is the universe  
@@ -54,7 +56,7 @@ For example, you can use 'DMX-SmartVT'
 - Available Ports: Select either Art-Net or E1.31 (DMX over ACN) with the input direction, you can also  
 specify a USB-DMX device if available.  
 Click on the 'Add Universe' button  
-
+    
 ![Screenshot 2](https://raw.githubusercontent.com/gobo-ws/rigport-smartvt/main/screenshot2.png)
   
 We don't need to specify any output port since we are only going to use OLA Trigger.  
@@ -75,6 +77,8 @@ Optionally, add a username and password if you are using authentication. Save an
 
 ![Screenshot 4](https://raw.githubusercontent.com/gobo-ws/rigport-smartvt/main/screenshot4.png)
   
+
+***
 ### Running OLA Trigger
 
 Head back to your terminal window and start OLA Trigger:  
@@ -107,10 +111,3 @@ To resume the screen, type:
 <br>
 To terminate the screen, press Ctrl + A, then press K, and when it asks if you really want to kill the  
 session, press Y.
-
-
-
-
-
-
-
