@@ -43,7 +43,7 @@ Open a web browser and visit [http://localhost:9090](http://localhost:9090). If 
 replace 'localhost' with the hostname or IP address of the machine running OLA.  
 Look for the 'Add Universe' button and click on it.  
 <br>
-![SCREENSHOT](SCREENSHOT)  
+![Screenshot 1](https://raw.githubusercontent.com/gobo-ws/rigport-smartvt/main/screenshot1.png)
 <br>
 A new dialog box will appear, prompting you to enter the necessary details for the new universe. This  
 includes specifying the Universe ID, Universe Name, and Available Ports.  
@@ -55,7 +55,7 @@ For example, you can use 'DMX-SmartVT'
 specify a USB-DMX device if available.  
 Click on the 'Add Universe' button  
 
-![SCREENSHOT](SCREENSHOT)  
+![Screenshot 2](https://raw.githubusercontent.com/gobo-ws/rigport-smartvt/main/screenshot2.png)
   
 We don't need to specify any output port since we are only going to use OLA Trigger.  
 If everything is okay, expand the menu on the left under Universes, and you will see the new universe.  
@@ -63,7 +63,7 @@ If everything is okay, expand the menu on the left under Universes, and you will
 Click on Universe DMX-SmartVT and select the DMX Monitor tab. Here, you will see the DMX data sent  
 from your light console. You can leave the window open to monitor the DMX data or close it.  
 
-![SCREENSHOT](SCREENSHOT)  
+![Screenshot 3](https://raw.githubusercontent.com/gobo-ws/rigport-smartvt/main/screenshot3.png)
   
 OLA trigger is quite simple, but unfortunately, it lacks a user-friendly interface. All configuration is  
 managed by editing the config file using a text editor, for instance, [Nano](https://www.nano-editor.org/).  
@@ -73,7 +73,7 @@ for example: **/home/pi**
 Open and edit the configuration file, modifying the hostname or IP address to match your device.  
 Optionally, add a username and password if you are using authentication. Save and close the file  
 
-![SCREENSHOT](SCREENSHOT)  
+![Screenshot 4](https://raw.githubusercontent.com/gobo-ws/rigport-smartvt/main/screenshot4.png)
   
 ### Running OLA Trigger
 
