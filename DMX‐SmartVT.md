@@ -38,11 +38,78 @@ UDP packets must be allowed for Art-Net or sACN. Additionally, accept incoming T
 9090 if you want to access OLA's web interface from another machine on your LAN.  
 <br>
 ### Add a universe in OLA  
-<br>
-Open a web browser and visit If you are accessing OLA from a different machine,  
+
+Open a web browser and visit [http://localhost:9090](http://localhost:9090). If you are accessing OLA from a different machine,  
 replace 'localhost' with the hostname or IP address of the machine running OLA.  
 Look for the 'Add Universe' button and click on it.  
 <br>
+![SCREENSHOT](SCREENSHOT)  
+<br>
+A new dialog box will appear, prompting you to enter the necessary details for the new universe. This  
+includes specifying the Universe ID, Universe Name, and Available Ports.  
+- Universe ID: This corresponds to the incoming universe from the light console. It is the universe  
+number that the light console is outputting to OLA.  
+- Universe Name: You can enter any name you prefer for this universe.  
+For example, you can use 'DMX-SmartVT'  
+- Available Ports: Select either Art-Net or E1.31 (DMX over ACN) with the input direction, you can also  
+specify a USB-DMX device if available.  
+Click on the 'Add Universe' button  
+
+![SCREENSHOT](SCREENSHOT)  
+  
+We don't need to specify any output port since we are only going to use OLA Trigger.  
+If everything is okay, expand the menu on the left under Universes, and you will see the new universe.  
+<br>
+Click on Universe DMX-SmartVT and select the DMX Monitor tab. Here, you will see the DMX data sent  
+from your light console. You can leave the window open to monitor the DMX data or close it.  
+
+![SCREENSHOT](SCREENSHOT)  
+  
+OLA trigger is quite simple, but unfortunately, it lacks a user-friendly interface. All configuration is  
+managed by editing the config file using a text editor, for instance, [Nano](https://www.nano-editor.org/).  
+<br>
+Download the rigport-smartvt configuration file and place it in your home directory,  
+for example: **/home/pi**  
+Open and edit the configuration file, modifying the hostname or IP address to match your device.  
+Optionally, add a username and password if you are using authentication. Save and close the file  
+
+![SCREENSHOT](SCREENSHOT)  
+  
+### Running OLA Trigger
+
+Head back to your terminal window and start OLA Trigger:  
+<br>
+`ola_trigger -u1 rigport-smartvt-1-channel.conf `
+<br>  
+**-u1** defines the universe it should listen to, which should be the same as specified earlier when you  
+created the new universe in OLA. Now it should run.  
+<br>
+It starts at slot 0, but you can simply change the DMX start address by using the offset option:  
+<br>
+`-o, --offset <slot_offset>`  
+<br>
+This applies an offset to the configured slots. For example, if the config file contains definitions for slots  
+0 and 1, running ola_trigger with -o 10 will watch for values on slots 10 and 11. The default value is 0  
+<br>
+Now you can control the socket via DMX on Universe 1 and Channel 1.  
+Sending values 0-114 will turn off the socket, while values 140-255 will turn it on.  
+<br>
+In Linux, you can run OLA Trigger in the background using the program 'Screen' for instance.  
+Run the command:  
+`sudo apt-get install screen`  
+if it is not already installed.  
+<br>
+`screen ola_trigger -u1 rigport-smartvt-1-channel.conf`  
+Then press Ctrl+A and then D to detach and run it in the background.  
+<br>
+To resume the screen, type:  
+`screen -r`  
+<br>
+To terminate the screen, press Ctrl + A, then press K, and when it asks if you really want to kill the  
+session, press Y.
+
+
+
 
 
 
