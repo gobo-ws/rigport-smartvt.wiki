@@ -55,6 +55,7 @@ number that the light console is outputting to OLA.
 For example, you can use 'DMX-SmartVT'  
 - Available Ports: Select either Art-Net or E1.31 (DMX over ACN) with the input direction, you can also  
 specify a USB-DMX device if available.  
+
 Click on the 'Add Universe' button  
     
 ![Screenshot 2](https://raw.githubusercontent.com/gobo-ws/rigport-smartvt/main/screenshot2.png)
@@ -73,7 +74,7 @@ managed by editing the config file using a text editor, for instance, [Nano](htt
 Download the rigport-smartvt configuration file and place it in your home directory,  
 for example: **/home/pi**  
 Open and edit the configuration file, modifying the hostname or IP address to match your device.  
-Optionally, add a username and password if you are using authentication. Save and close the file  
+Optionally, add a username and password if you are using authentication. Save and close the file.  
 
 ![Screenshot 4](https://raw.githubusercontent.com/gobo-ws/rigport-smartvt/main/screenshot4.png)  
 <br>
@@ -108,6 +109,5 @@ Then press Ctrl+A and then D to detach and run it in the background.
 <br>
 To resume the screen, type:  
 `screen -r`  
-<br>
 To terminate the screen, press Ctrl + A, then press K, and when it asks if you really want to kill the  
 session, press Y.
