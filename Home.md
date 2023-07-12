@@ -75,8 +75,8 @@ for example: **/home/pi**
 Open and edit the configuration file, modifying the hostname or IP address to match your device.  
 Optionally, add a username and password if you are using authentication. Save and close the file  
 
-![Screenshot 4](https://raw.githubusercontent.com/gobo-ws/rigport-smartvt/main/screenshot4.png)
-  
+![Screenshot 4](https://raw.githubusercontent.com/gobo-ws/rigport-smartvt/main/screenshot4.png)  
+<br>
 
 ***
 ### Running OLA Trigger
