@@ -11,7 +11,7 @@ There are several guides depending on what operating system you are using.
 You can install it on Linux, Mac and Windows 10/11 using WSL (Windows Subsystem for Linux)  
 <br>
 In this guide we will show you how to install it on a Raspberry Pi with the operating system  
-Raspberry Pi OS (Linux). You can compile the source code by yourself or install it using the easier way:  
+Raspberry Pi OS (Linux). You can [compile the source code by yourself](https://github.com/gobo-ws/misc/blob/master/OLA_install_RPi4.md) or install it using the easier way:  
 Advanced Package Tool (APT)  
 <br>
 Open a terminal window and run the following commands:  
