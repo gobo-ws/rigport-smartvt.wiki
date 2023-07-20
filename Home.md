@@ -71,7 +71,7 @@ from your light console. You can leave the window open to monitor the DMX data o
 OLA trigger is quite simple, but unfortunately, it lacks a user-friendly interface. All configuration is  
 managed by editing the config file using a text editor, for instance, [Nano](https://www.nano-editor.org/).  
 <br>
-Download the rigport-smartvt configuration file and place it in your home directory,  
+[Download the rigport-smartvt configuration file](https://github.com/gobo-ws/rigport-smartvt/tree/main/ola-trigger) and place it in your home directory,  
 for example: **/home/pi**  
 Open and edit the configuration file, modifying the hostname or IP address to match your device.  
 Optionally, add a username and password if you are using authentication. Save and close the file.  
